@@ -38,10 +38,23 @@
     "postalCode": "78613",
     "addressCountry": "US"
   },
-  "geo": { "@type": "GeoCoordinates", "latitude": "[confirm]", "longitude": "[confirm]" },
+  "geo": { "@type": "GeoCoordinates", "latitude": "30.5194377", "longitude": "-97.7742844" },
   "areaServed": ["Cedar Park", "Austin", "Central Texas"],
-  "openingHoursSpecification": [ "[confirm hours]" ],
-  "sameAs": ["[Google Business Profile URL]"]
+  "openingHoursSpecification": [ 
+  {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "opens": "08:00",
+      "closes": "17:00"
+    },
+  ],
+  "sameAs": ["https://www.google.com/maps?cid=12536839416194729209"]
 }
 </script>
 <script type="application/ld+json">
@@ -340,7 +353,7 @@
 
   <!-- Featured article -->
   <a href="articles/what-to-expect-fitting" class="article-featured">
-    <img src="assets/img/Missy fitting.jpg"
+    <img fetchpriority="high" src="assets/img/Missy fitting.jpg"
          alt="Missy Garner, measuring a patient's leg for a compression garment">
     <div class="article-featured-body">
       <div class="article-cat">Compression Therapy</div>
